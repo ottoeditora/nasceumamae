@@ -97,7 +97,11 @@
 
         /* PARA QUEM */
         .for-you { background: var(--card-white); }
-        .for-you-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 950px; margin: 0 auto; }
+        .for-you-layout { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 50px; align-items: center; max-width: 1120px; margin: 0 auto; }
+        .for-you-image { position: relative; }
+        .for-you-image::before { content: ''; position: absolute; inset: -16px; background: radial-gradient(circle, rgba(247,246,126,0.55) 0%, transparent 70%); z-index: 0; }
+        .for-you-image img { position: relative; z-index: 1; border-radius: 20px; box-shadow: var(--shadow-medium); }
+        .for-you-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
         .for-you-item { display: flex; align-items: flex-start; gap: 16px; background: var(--cream); padding: 26px 28px; border-radius: 18px; border: 1px solid var(--border-soft); }
         .for-you-item .fy-icon { width: 40px; height: 40px; border-radius: 50%; background: var(--pear); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
         .for-you-item .fy-icon i { color: var(--olive); font-size: 0.95rem; }
@@ -212,6 +216,8 @@
             .hero-ctas { justify-content: center; }
             .hero-microcopy { justify-content: center; }
             .hero-book { margin-top: 30px; }
+            .for-you-layout { grid-template-columns: 1fr; }
+            .for-you-image { max-width: 420px; margin: 0 auto; }
             .for-you-grid { grid-template-columns: 1fr; }
             .roi-grid { grid-template-columns: 1fr; }
             .roi-visual { position: static; order: -1; margin-bottom: 10px; max-width: 480px; margin-left: auto; margin-right: auto; }
@@ -242,7 +248,7 @@
 
     <header id="main-header">
         <div class="container nav-container">
-            <a href="#topo"><img src="https://i.postimg.cc/g23mDDRH/LOGO.png" alt="Otto Editora" class="brand-logo-img"></a>
+            <a href="#topo"><img src="NASCEUMAMAE/LOGO.png" alt="Otto Editora" class="brand-logo-img"></a>
             <a href="https://wa.me/4884328194/" target="_blank" class="btn btn-primary nav-cta">Quero minha vaga</a>
         </div>
     </header>
@@ -266,7 +272,7 @@
             <div class="hero-book reveal active delay-2">
                 <div>
                     <div class="hero-book-frame">
-                        <img src="https://i.postimg.cc/13fvxT0P/Design-sem-nome-(17)-Photoroom.png" alt="Capa do livro Nasce uma Mãe, Renasce uma Carreira">
+                        <img src="NASCEUMAMAE/MOCKUP%20LIVRO.png" alt="Capa do livro Nasce uma Mãe, Renasce uma Carreira">
                     </div>
                     <div class="hero-vaga-tag"><i class="fa-solid fa-users"></i> Até 20 mulheres coautoras</div>
                 </div>
@@ -281,6 +287,10 @@
                 <span class="section-eyebrow">Perfil da coautora</span>
                 <h2 class="section-title">Este livro é para você, <span class="accent">se</span></h2>
                 <p class="section-subtitle">A curadoria busca histórias reais de mulheres que viveram uma virada profissional com a chegada dos filhos.</p>
+            </div>
+            <div class="for-you-layout">
+            <div class="for-you-image reveal">
+                <img src="NASCEUMAMAE/ESTE%20LIVRO%20%C3%89%20PRA%20VOC%C3%8A%20SE.jpg" alt="Mulheres que mudaram o rumo da carreira depois da maternidade">
             </div>
             <div class="for-you-grid">
                 <div class="for-you-item reveal">
@@ -299,6 +309,7 @@
                     <div class="fy-icon"><i class="fa-solid fa-feather-pointed"></i></div>
                     <p>Você nunca escreveu um livro, mas quer transformar sua história em capítulo, com ISBN, curadoria e acompanhamento editorial em cada etapa.</p>
                 </div>
+            </div>
             </div>
         </div>
     </section>
@@ -347,7 +358,7 @@
                 </div>
                 <div class="roi-visual reveal delay-2">
                     <div class="roi-visual-frame">
-                        <img src="https://i.postimg.cc/RhpbKz1Y/Frame-57.png" alt="Bastidores de lançamentos e sessões de autógrafos de autoras da Otto Editora">
+                        <img src="NASCEUMAMAE/RETORNO%20SOBRE%20O%20INVESTIMENTO.png" alt="Bastidores de lançamentos e sessões de autógrafos de autoras da Otto Editora">
                     </div>
                     <p class="roi-visual-caption">Bastidores de obras anteriores da Otto Editora</p>
                 </div>
@@ -418,7 +429,7 @@
                 <div class="testi-card reveal">
                     <i class="fa-solid fa-quote-right quote-icon"></i>
                     <div class="testi-profile">
-                        <img src="https://i.postimg.cc/FRTTXMtG/Whats-App-Image-2026-06-10-at-18-11-48.jpg" alt="Gisele Penteado" class="testi-avatar">
+                        <img src="NASCEUMAMAE/GISELE.jpeg" alt="Gisele Penteado" class="testi-avatar">
                         <div class="testi-meta"><h4>Gisele Penteado</h4><p>Gestora de TI</p></div>
                     </div>
                     <p class="testi-text">"Escrever foi uma experiência muito especial! Revisitei muitas memórias, relembrei momentos importantes da minha história... foi libertador."</p>
@@ -426,7 +437,7 @@
                 <div class="testi-card reveal delay-1">
                     <i class="fa-solid fa-quote-right quote-icon"></i>
                     <div class="testi-profile">
-                        <img src="https://i.postimg.cc/4dyzVnMb/Ana.png" alt="Ana Caldart" class="testi-avatar">
+                        <img src="NASCEUMAMAE/Ana.png" alt="Ana Caldart" class="testi-avatar">
                         <div class="testi-meta"><h4>Ana Caldart</h4><p>Psicanalista e Head</p></div>
                     </div>
                     <p class="testi-text">"Eu adorei escrever e achei o processo de revisão muito bom!"</p>
@@ -434,7 +445,7 @@
                 <div class="testi-card reveal delay-2">
                     <i class="fa-solid fa-quote-right quote-icon"></i>
                     <div class="testi-profile">
-                        <img src="https://i.postimg.cc/4dyzVnMv/Whats-App-Image-2026-06-22-at-10-41-02.jpg" alt="Erika Emanuelle" class="testi-avatar">
+                        <img src="NASCEUMAMAE/ERIKA.jpeg" alt="Erika Emanuelle" class="testi-avatar">
                         <div class="testi-meta"><h4>Erika Emanuelle</h4><p>COO</p></div>
                     </div>
                     <p class="testi-text">"Gostei tanto da experiência que estou escrevendo outras obras para serem publicadas em breve."</p>
@@ -549,7 +560,7 @@
     <footer>
         <div class="container">
             <div class="footer-inner">
-                <a href="#topo"><img src="https://i.postimg.cc/g23mDDRH/LOGO.png" alt="Otto Editora" class="brand-logo-img" style="height:34px;"></a>
+                <a href="#topo"><img src="NASCEUMAMAE/LOGO.png" alt="Otto Editora" class="brand-logo-img" style="height:34px;"></a>
                 <a href="https://ottoeditora.com.br" class="footer-back">Conheça a Otto Editora &rarr;</a>
             </div>
             <div class="footer-bottom">
